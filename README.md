@@ -39,6 +39,10 @@ I recommend you to use the 64 bit variant. Only use 32 bit if your pc is not run
 >- Disabled false positive warnings in EDB related to capabilities and recruit lines. This will have to be implemented per region level.
 >- Fixed an issue in `descr_cultures.txt`, where it would 'skip' an additional line and thus break whole parser.
 
+>***Patch 1.0.26.2***
+>- Fixed an issue where having a `data/data` directory structure (for whatever reasons), caused the resources not being found by the indexer.
+>- Fixed an issue where having a name defined both in characters and surnames for the same faction, resulting in a false positive.
+
 ## Version 1.0.25
 - Added parse support for `export_descr_ancillaries` and `export_descr_character_traits.txt`
 - Added parse support for Triggers (for both EDA end EDCT)
