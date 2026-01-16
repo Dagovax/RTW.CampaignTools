@@ -23,6 +23,10 @@ I recommend you to use the 64 bit variant. Only use 32 bit if your pc is not run
 ---
 # Change Log
 
+## Version 1.0.27
+- Added **Tools -> Animation -> Batch Modifier Tool**, a very helpful tool for *removing* relative bone indices.
+- Although there are only a couple of people that even worked with animations (and less with multiple bone positioning), its useful for me.
+
 ## Version 1.0.26
 - Added parse support for `export_descr_buildings.txt` and its required text files as well as `descr_ui_buildings.txt`
 - Added optional (ignorable via settings) warning for orphan mercenary units in `export_descr_unit.txt`
